@@ -1,0 +1,27 @@
+# Virtual Environment
+.venv/
+
+# Environment variables (API keys)
+.env
+
+# Downloaded audio/video files
+downloads/
+
+# Chroma vector database
+vector_db/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# AI model files
+*.pt
+*.bin

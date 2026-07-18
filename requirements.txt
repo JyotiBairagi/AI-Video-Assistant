@@ -1,0 +1,39 @@
+# ── UI ────────────────────────────────────────────────
+streamlit
+
+# ── Audio acquisition ────────────────────────────────
+yt-dlp                  # download audio from YouTube URLs
+ffmpeg-python            # audio extraction/conversion (requires ffmpeg installed on system)
+pydub                    # audio handling/trimming/format conversion
+
+# ── Transcription (local Whisper) ────────────────────
+openai-whisper            # local Whisper transcription
+# faster-whisper          # optional: much faster CTranslate2-based alternative, swap in if needed
+torch                     # required by Whisper (install the CUDA build separately if using GPU)
+
+# ── Translation (Hindi -> English) ───────────────────
+deep-translator           # simple wrapper for translation APIs
+# Alternative: rely on Whisper's built-in translate task instead of a separate library
+
+# ── LLM orchestration (LangChain + Mistral) ──────────
+langchain
+langchain-core
+langchain-mistralai
+langchain-community
+
+# ── RAG pipeline ──────────────────────────────────────
+chromadb                  # vector store
+sentence-transformers     # Hugging Face embeddings
+langchain-huggingface      # LangChain <-> HF embeddings integration
+tiktoken                  # token counting/splitting utilities
+
+# ── Export (PDF / TXT) ────────────────────────────────
+reportlab                 # PDF generation
+fpdf2                     # lightweight alternative PDF generator
+# TXT export needs no extra library (built-in file I/O)
+
+# ── Utilities ─────────────────────────────────────────
+python-dotenv              # load API keys from .env
+requests
+tqdm
+numpy
